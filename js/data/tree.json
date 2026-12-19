@@ -1,0 +1,272 @@
+{
+ "nodes": {
+  "Start": {
+   "name": "Start",
+   "upgrade": "xp_default",
+   "x": 1.0,
+   "y": 0,
+   "w": 32.0,
+   "h": 32,
+   "connected": [
+    "MoneyPerSecond1",
+    "UnlockDouble",
+    "GainMoreXPPerWin",
+    "IncreaseAllBetPayout"
+   ]
+  },
+  "MoneyPerSecond1": {
+   "name": "MoneyPerSecond1",
+   "upgrade": "money_per_second_1",
+   "x": 1.0,
+   "y": -70.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": [
+    "BetterPayoutBlackjack",
+    "BetterPayoutNormalWin",
+    "MoneyPerSecond2"
+   ]
+  },
+  "MoneyPerSecond2": {
+   "name": "MoneyPerSecond2",
+   "upgrade": "money_per_second_2",
+   "x": 153.0,
+   "y": -70.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": [
+    "IncreaseMaxBet",
+    "MoneyPerSecond3"
+   ]
+  },
+  "MoneyPerSecond3": {
+   "name": "MoneyPerSecond3",
+   "upgrade": "money_per_second_3",
+   "x": 275.0,
+   "y": -70.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": []
+  },
+  "IncreaseAllBetPayout": {
+   "name": "IncreaseAllBetPayout",
+   "upgrade": "increase_all_bet_payout",
+   "x": 1.0,
+   "y": 105.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": [
+    "UnlockFiveCardCharlie"
+   ]
+  },
+  "UnlockFiveCardCharlie": {
+   "name": "UnlockFiveCardCharlie",
+   "upgrade": "unlock_five_card_charlie",
+   "x": -81.0,
+   "y": 176.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": [
+    "UnlockSixCardCharlie"
+   ]
+  },
+  "UnlockSixCardCharlie": {
+   "name": "UnlockSixCardCharlie",
+   "upgrade": "unlock_six_card_charlie",
+   "x": -152.0,
+   "y": 241.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": []
+  },
+  "UnlockDouble": {
+   "name": "UnlockDouble",
+   "upgrade": "unlock_double",
+   "x": -90.0,
+   "y": 0,
+   "w": 32.0,
+   "h": 32,
+   "connected": [
+    "UnlockSplit"
+   ]
+  },
+  "UnlockSplit": {
+   "name": "UnlockSplit",
+   "upgrade": "unlock_split",
+   "x": -184.0,
+   "y": 0,
+   "w": 32.0,
+   "h": 32,
+   "connected": [
+    "UnlockInsurance"
+   ]
+  },
+  "UnlockInsurance": {
+   "name": "UnlockInsurance",
+   "upgrade": "unlock_insurance",
+   "x": -281.0,
+   "y": 0,
+   "w": 32.0,
+   "h": 32,
+   "connected": [
+    "BetterPayoutInsurance"
+   ]
+  },
+  "BetterPayoutInsurance": {
+   "name": "BetterPayoutInsurance",
+   "upgrade": "better_payout_insurance",
+   "x": -324.0,
+   "y": 68.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": []
+  },
+  "BetterPayoutBlackjack": {
+   "name": "BetterPayoutBlackjack",
+   "upgrade": "better_payout_blackjack",
+   "x": 67.0,
+   "y": -135.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": []
+  },
+  "BetterPayoutNormalWin": {
+   "name": "BetterPayoutNormalWin",
+   "upgrade": "better_payout_normal_win",
+   "x": -66.0,
+   "y": -135.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": [
+    "CashbackWhenLose",
+    "BetterPayoutTie"
+   ]
+  },
+  "BetterPayoutTie": {
+   "name": "BetterPayoutTie",
+   "upgrade": "better_payout_tie",
+   "x": -176.0,
+   "y": -183.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": []
+  },
+  "CashbackWhenLose": {
+   "name": "CashbackWhenLose",
+   "upgrade": "cashback_when_lose",
+   "x": -66.0,
+   "y": -225.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": [
+    "RedealFirstCards"
+   ]
+  },
+  "RedealFirstCards": {
+   "name": "RedealFirstCards",
+   "upgrade": "redeal_first_cards",
+   "x": -66.0,
+   "y": -310.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": []
+  },
+  "GainMoreXPPerWin": {
+   "name": "GainMoreXPPerWin",
+   "upgrade": "gain_1_more_xp_win",
+   "x": 65.0,
+   "y": 63.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": [
+    "GainMoreXPPerHand"
+   ]
+  },
+  "GainMoreXPPerHand": {
+   "name": "GainMoreXPPerHand",
+   "upgrade": "gain_1_more_xp_per_hand",
+   "x": 128.0,
+   "y": 128.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": []
+  },
+  "IncreaseMaxBet": {
+   "name": "IncreaseMaxBet",
+   "upgrade": "increase_max_bet",
+   "x": 211.0,
+   "y": -135.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": [
+    "IncreaseMaxBet2",
+    "UnlockAutoplay"
+   ]
+  },
+  "IncreaseMaxBet2": {
+   "name": "IncreaseMaxBet2",
+   "upgrade": "increase_max_bet_2",
+   "x": 273.0,
+   "y": -190.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": [
+    "IncreaseMaxBet3"
+   ]
+  },
+  "IncreaseMaxBet3": {
+   "name": "IncreaseMaxBet3",
+   "upgrade": "increase_max_bet_3",
+   "x": 332.0,
+   "y": -243.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": [
+    "IncreaseMaxBet4"
+   ]
+  },
+  "IncreaseMaxBet4": {
+   "name": "IncreaseMaxBet4",
+   "upgrade": "increase_max_bet_4",
+   "x": 399.0,
+   "y": -298.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": []
+  },
+  "UnlockAutoplay": {
+   "name": "UnlockAutoplay",
+   "upgrade": "unlock_autoplay",
+   "x": 343.0,
+   "y": -135.0,
+   "w": 32.0,
+   "h": 32.0,
+   "connected": []
+  }
+ },
+ "order": [
+  "Start",
+  "MoneyPerSecond1",
+  "MoneyPerSecond2",
+  "MoneyPerSecond3",
+  "IncreaseAllBetPayout",
+  "UnlockFiveCardCharlie",
+  "UnlockSixCardCharlie",
+  "UnlockDouble",
+  "UnlockSplit",
+  "UnlockInsurance",
+  "BetterPayoutInsurance",
+  "BetterPayoutBlackjack",
+  "BetterPayoutNormalWin",
+  "BetterPayoutTie",
+  "CashbackWhenLose",
+  "RedealFirstCards",
+  "GainMoreXPPerWin",
+  "GainMoreXPPerHand",
+  "IncreaseMaxBet",
+  "IncreaseMaxBet2",
+  "IncreaseMaxBet3",
+  "IncreaseMaxBet4",
+  "UnlockAutoplay"
+ ]
+}

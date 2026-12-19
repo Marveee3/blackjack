@@ -1,0 +1,296 @@
+{
+ "better_payout_blackjack": {
+  "id": "better_payout_blackjack",
+  "name": "INCREASE_BLACKJACK_PAYOUT_NAME",
+  "desc": "INCREASE_BLACKJACK_PAYOUT_DESCR",
+  "icon": "art/ui/shop_icons/black_jack_shop_icon.png",
+  "resourceType": 1,
+  "costs": [
+   48.0,
+   72.0,
+   96.0,
+   120.0,
+   144.0,
+   200.0,
+   280.0
+  ]
+ },
+ "better_payout_insurance": {
+  "id": "better_payout_insurance",
+  "name": "INCREASE_INSURANCE_PAYOUT_NAME",
+  "desc": "INCREASE_INSURANCE_PAYOUT_DESCR",
+  "icon": "art/ui/shop_icons/insurance_payout.png",
+  "resourceType": 1,
+  "costs": [
+   60.0,
+   96.0,
+   120.0,
+   144.0,
+   180.0,
+   216.0,
+   300.0,
+   420.0
+  ]
+ },
+ "better_payout_normal_win": {
+  "id": "better_payout_normal_win",
+  "name": "INCREASE_STANDARD_WIN_PAYOUT_NAME",
+  "desc": "INCREASE_STANDARD_WIN_PAYOUT_DESCR",
+  "icon": "art/ui/shop_icons/win_shop_icon.png",
+  "resourceType": 1,
+  "costs": [
+   72.0,
+   84.0,
+   96.0,
+   108.0,
+   120.0,
+   132.0,
+   200.0,
+   300.0
+  ]
+ },
+ "better_payout_tie": {
+  "id": "better_payout_tie",
+  "name": "INCREASE_TIE_PAYOUT_NAME",
+  "desc": "INCREASE_TIE_PAYOUT_DESCR",
+  "icon": "art/ui/shop_icons/tie.png",
+  "resourceType": 1,
+  "costs": [
+   96.0,
+   144.0,
+   180.0,
+   280.0,
+   420.0,
+   600.0
+  ]
+ },
+ "cashback_when_lose": {
+  "id": "cashback_when_lose",
+  "name": "CASHBACK_ON_LOSE_NAME",
+  "desc": "CASHBACK_ON_LOSE_DESCR",
+  "icon": "art/ui/shop_icons/cashback.png",
+  "resourceType": 1,
+  "costs": [
+   300.0,
+   600.0,
+   900.0,
+   1400.0,
+   2100.0,
+   3200.0,
+   4800.0
+  ]
+ },
+ "gain_1_more_xp_per_hand": {
+  "id": "gain_1_more_xp_per_hand",
+  "name": "MORE_XP_HAND_PLAYED_NAME",
+  "desc": "MORE_XP_HAND_PLAYED_DESCR",
+  "icon": "art/ui/shop_icons/xp_3.png",
+  "resourceType": 1,
+  "costs": [
+   120.0,
+   240.0,
+   360.0,
+   720.0,
+   1440.0
+  ]
+ },
+ "gain_1_more_xp_win": {
+  "id": "gain_1_more_xp_win",
+  "name": "MORE_XP_WIN_NAME",
+  "desc": "MORE_XP_WIN_DESCR",
+  "icon": "art/ui/shop_icons/xp_2.png",
+  "resourceType": 1,
+  "costs": [
+   36.0,
+   72.0,
+   144.0,
+   300.0,
+   600.0
+  ]
+ },
+ "increase_all_bet_payout": {
+  "id": "increase_all_bet_payout",
+  "name": "INCREASE_ALL_BET_PAYOUT_NAME",
+  "desc": "INCREASE_ALL_BET_PAYOUT_DESCR",
+  "icon": "art/ui/shop_icons/pile_of_cash.png",
+  "resourceType": 0,
+  "costs": [
+   500000.0,
+   5000000.0,
+   50000000.0,
+   500000000.0,
+   5000000000.0,
+   50000000000.0,
+   500000000000.0,
+   5000000000000.0
+  ]
+ },
+ "increase_max_bet": {
+  "id": "increase_max_bet",
+  "name": "INCREASE_MAX_BET_NAME",
+  "desc": "INCREASE_MAX_BET_DESCR",
+  "icon": "art/ui/shop_icons/max_bet_chip.png",
+  "resourceType": 0,
+  "costs": [
+   750000.0
+  ]
+ },
+ "increase_max_bet_2": {
+  "id": "increase_max_bet_2",
+  "name": "INCREASE_MAX_BET_TWO_NAME",
+  "desc": "INCREASE_MAX_BET_TWO_DESCR",
+  "icon": "art/ui/shop_icons/max_bet_chip.png",
+  "resourceType": 0,
+  "costs": [
+   7500000.0
+  ]
+ },
+ "increase_max_bet_3": {
+  "id": "increase_max_bet_3",
+  "name": "INCREASE_MAX_BET_THREE_NAME",
+  "desc": "INCREASE_MAX_BET_THREE_DESCR",
+  "icon": "art/ui/shop_icons/max_bet_chip.png",
+  "resourceType": 0,
+  "costs": [
+   150000000.0
+  ]
+ },
+ "increase_max_bet_4": {
+  "id": "increase_max_bet_4",
+  "name": "INCREASE_MAX_BET_INFINITE_NAME",
+  "desc": "INCREASE_MAX_BET_INFINITE_DESCR",
+  "icon": "art/ui/shop_icons/max_bet_chip.png",
+  "resourceType": 0,
+  "costs": [
+   10000000000.0
+  ]
+ },
+ "money_per_second_1": {
+  "id": "money_per_second_1",
+  "name": "MONEY_GENERATOR_NAME",
+  "desc": "MONEY_GENERATOR_DESCR",
+  "icon": "art/ui/shop_icons/money-1.png",
+  "resourceType": 1,
+  "costs": [
+   12.0,
+   12.0,
+   18.0,
+   24.0,
+   36.0,
+   60.0,
+   90.0,
+   140.0
+  ]
+ },
+ "money_per_second_2": {
+  "id": "money_per_second_2",
+  "name": "MONEY_GENERATOR_TWO_NAME",
+  "desc": "MONEY_GENERATOR_TWO_DESCR",
+  "icon": "art/ui/shop_icons/money-2.png",
+  "resourceType": 1,
+  "costs": [
+   48.0,
+   60.0,
+   72.0,
+   84.0,
+   120.0,
+   180.0,
+   260.0
+  ]
+ },
+ "money_per_second_3": {
+  "id": "money_per_second_3",
+  "name": "MONEY_GENERATOR_THREE_NAME",
+  "desc": "MONEY_GENERATOR_THREE_DESCR",
+  "icon": "art/ui/shop_icons/money-3.png",
+  "resourceType": 1,
+  "costs": [
+   180.0,
+   240.0,
+   300.0,
+   360.0,
+   420.0,
+   600.0,
+   850.0,
+   1200.0
+  ]
+ },
+ "redeal_first_cards": {
+  "id": "redeal_first_cards",
+  "name": "REDEAL_FIRST_CARDS_NAME",
+  "desc": "REDEAL_FIRST_CARDS_DESCR",
+  "icon": "art/ui/shop_icons/redeal.png",
+  "resourceType": 1,
+  "costs": [
+   600.0
+  ]
+ },
+ "unlock_autoplay": {
+  "id": "unlock_autoplay",
+  "name": "UNLOCK_AUTOPLAY_NAME",
+  "desc": "UNLOCK_AUTOPLAY_DESCR",
+  "icon": "art/ui/shop_icons/autoplay.png",
+  "resourceType": 0,
+  "costs": [
+   50000000.0
+  ]
+ },
+ "unlock_double": {
+  "id": "unlock_double",
+  "name": "UNLOCK_DOUBLE_NAME",
+  "desc": "UNLOCK_DOUBLE_DESCR",
+  "icon": "art/ui/shop_icons/double_down.png",
+  "resourceType": 1,
+  "costs": [
+   60.0
+  ]
+ },
+ "unlock_five_card_charlie": {
+  "id": "unlock_five_card_charlie",
+  "name": "UNLOCK_FIVE_CARD_CHARLIE_NAME",
+  "desc": "UNLOCK_FIVE_CARD_CHARLIE_DESCR",
+  "icon": "art/ui/shop_icons/5-card-charlie.png",
+  "resourceType": 0,
+  "costs": [
+   250000.0
+  ]
+ },
+ "unlock_insurance": {
+  "id": "unlock_insurance",
+  "name": "UNLOCK_INSURANCE_NAME",
+  "desc": "UNLOCK_INSURANCE_DESCR",
+  "icon": "art/ui/shop_icons/insurance.png",
+  "resourceType": 1,
+  "costs": [
+   60.0
+  ]
+ },
+ "unlock_six_card_charlie": {
+  "id": "unlock_six_card_charlie",
+  "name": "UNLOCK_SIX_CARD_CHARLIE_NAME",
+  "desc": "UNLOCK_SIX_CARD_CHARLIE_DESCR",
+  "icon": "art/ui/shop_icons/6-card-charlie.png",
+  "resourceType": 0,
+  "costs": [
+   750000.0
+  ]
+ },
+ "unlock_split": {
+  "id": "unlock_split",
+  "name": "UNLOCK_SPLIT_NAME",
+  "desc": "UNLOCK_SPLIT_DESCR",
+  "icon": "art/ui/shop_icons/split.png",
+  "resourceType": 1,
+  "costs": [
+   60.0
+  ]
+ },
+ "xp_default": {
+  "id": "xp_default",
+  "name": "XP_PER_HAND_NAME",
+  "desc": "XP_PER_HAND_DESCR",
+  "icon": "art/ui/shop_icons/xp.png",
+  "resourceType": 1,
+  "costs": []
+ }
+}

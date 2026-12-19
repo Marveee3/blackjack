@@ -1,0 +1,458 @@
+{
+ "nodes": {
+  "start": {
+   "id": "start",
+   "name": "ACH_START_NAME",
+   "desc": "ACH_D_START",
+   "n": 1,
+   "icon": "art/ui/shop_icons/xp.png",
+   "counter": "hands",
+   "threshold": 1,
+   "hidden": false,
+   "reward": {
+    "points": 1
+   },
+   "x": 0,
+   "y": 0,
+   "requires": [],
+   "connected": [
+    "g10",
+    "rmax",
+    "lwin",
+    "w10k",
+    "mlogin1"
+   ]
+  },
+  "g10": {
+   "id": "g10",
+   "name": "ACH_G10_NAME",
+   "desc": "ACH_D_HANDS",
+   "n": 10,
+   "icon": "art/ui/ach_icons/cards_fan.png",
+   "counter": "hands",
+   "threshold": 10,
+   "hidden": false,
+   "reward": {
+    "points": 2
+   },
+   "x": 160,
+   "y": -180,
+   "requires": [],
+   "connected": [
+    "start",
+    "g100"
+   ]
+  },
+  "g100": {
+   "id": "g100",
+   "name": "ACH_G100_NAME",
+   "desc": "ACH_D_HANDS",
+   "n": 100,
+   "icon": "art/ui/ach_icons/cards_fan.png",
+   "counter": "hands",
+   "threshold": 100,
+   "hidden": false,
+   "reward": {
+    "points": 5
+   },
+   "x": 320,
+   "y": -180,
+   "requires": [
+    "g10"
+   ],
+   "connected": [
+    "g10",
+    "g1000"
+   ]
+  },
+  "g1000": {
+   "id": "g1000",
+   "name": "ACH_G1000_NAME",
+   "desc": "ACH_D_HANDS",
+   "n": 1000,
+   "icon": "art/ui/ach_icons/cards_fan.png",
+   "counter": "hands",
+   "threshold": 1000,
+   "hidden": true,
+   "reward": {
+    "points": 20,
+    "xp": 1
+   },
+   "x": 480,
+   "y": -180,
+   "requires": [
+    "g100"
+   ],
+   "connected": [
+    "g100",
+    "gbet"
+   ]
+  },
+  "gbet": {
+   "id": "gbet",
+   "name": "ACH_GBET_NAME",
+   "desc": "ACH_D_BET_TOTAL",
+   "n": 10000,
+   "icon": "art/ui/shop_icons/pile_of_cash.png",
+   "counter": "total_bet",
+   "threshold": 10000,
+   "hidden": false,
+   "reward": {
+    "points": 5
+   },
+   "x": 640,
+   "y": -180,
+   "requires": [
+    "g10"
+   ],
+   "connected": [
+    "g1000"
+   ]
+  },
+  "rmax": {
+   "id": "rmax",
+   "name": "ACH_RMAX_NAME",
+   "desc": "ACH_D_BET_ONE",
+   "n": 500,
+   "icon": "art/ui/shop_icons/max_bet_chip.png",
+   "counter": "max_bet",
+   "threshold": 500,
+   "hidden": false,
+   "reward": {
+    "points": 1
+   },
+   "x": 160,
+   "y": -90,
+   "requires": [],
+   "connected": [
+    "start",
+    "rdou"
+   ]
+  },
+  "rdou": {
+   "id": "rdou",
+   "name": "ACH_RDOU_NAME",
+   "desc": "ACH_D_COUNT",
+   "n": 5,
+   "icon": "art/ui/shop_icons/double_down.png",
+   "counter": "doubles",
+   "threshold": 5,
+   "hidden": false,
+   "reward": {
+    "points": 2
+   },
+   "x": 320,
+   "y": -90,
+   "requires": [
+    "rmax"
+   ],
+   "connected": [
+    "rmax",
+    "rspl"
+   ]
+  },
+  "rspl": {
+   "id": "rspl",
+   "name": "ACH_RSPL_NAME",
+   "desc": "ACH_D_COUNT",
+   "n": 3,
+   "icon": "art/ui/shop_icons/split.png",
+   "counter": "splits",
+   "threshold": 3,
+   "hidden": false,
+   "reward": {
+    "points": 3
+   },
+   "x": 480,
+   "y": -90,
+   "requires": [
+    "rdou"
+   ],
+   "connected": [
+    "rdou",
+    "rins"
+   ]
+  },
+  "rins": {
+   "id": "rins",
+   "name": "ACH_RINS_NAME",
+   "desc": "ACH_D_COUNT",
+   "n": 1,
+   "icon": "art/ui/shop_icons/insurance.png",
+   "counter": "insurance",
+   "threshold": 1,
+   "hidden": false,
+   "reward": {
+    "points": 3
+   },
+   "x": 640,
+   "y": -90,
+   "requires": [
+    "rspl"
+   ],
+   "connected": [
+    "rspl"
+   ]
+  },
+  "lwin": {
+   "id": "lwin",
+   "name": "ACH_LWIN_NAME",
+   "desc": "ACH_D_WIN",
+   "n": 1,
+   "icon": "art/ui/shop_icons/win_shop_icon.png",
+   "counter": "hands_won",
+   "threshold": 1,
+   "hidden": false,
+   "reward": {
+    "points": 1,
+    "cosmetic": "back_royal"
+   },
+   "x": 160,
+   "y": 0,
+   "requires": [],
+   "connected": [
+    "start",
+    "lbj"
+   ]
+  },
+  "lbj": {
+   "id": "lbj",
+   "name": "ACH_LBJ_NAME",
+   "desc": "ACH_D_COUNT",
+   "n": 1,
+   "icon": "art/ui/shop_icons/black_jack_shop_icon.png",
+   "counter": "blackjacks",
+   "threshold": 1,
+   "hidden": false,
+   "reward": {
+    "points": 2
+   },
+   "x": 320,
+   "y": 0,
+   "requires": [
+    "lwin"
+   ],
+   "connected": [
+    "lwin",
+    "lchar"
+   ]
+  },
+  "lchar": {
+   "id": "lchar",
+   "name": "ACH_LCHAR_NAME",
+   "desc": "ACH_D_COUNT",
+   "n": 1,
+   "icon": "art/ui/shop_icons/5-card-charlie.png",
+   "counter": "charlie",
+   "threshold": 1,
+   "hidden": true,
+   "reward": {
+    "points": 5
+   },
+   "x": 480,
+   "y": 0,
+   "requires": [
+    "lbj"
+   ],
+   "connected": [
+    "lbj",
+    "lstr"
+   ]
+  },
+  "lstr": {
+   "id": "lstr",
+   "name": "ACH_LSTR_NAME",
+   "desc": "ACH_D_STREAK",
+   "n": 5,
+   "icon": "art/ui/ach_icons/flame.png",
+   "counter": "win_streak",
+   "threshold": 5,
+   "hidden": false,
+   "reward": {
+    "points": 5
+   },
+   "x": 640,
+   "y": 0,
+   "requires": [
+    "lwin"
+   ],
+   "connected": [
+    "lchar"
+   ]
+  },
+  "w10k": {
+   "id": "w10k",
+   "name": "ACH_W10K_NAME",
+   "desc": "ACH_D_MONEY",
+   "n": 10000,
+   "icon": "art/ui/shop_icons/money-1.png",
+   "counter": "money",
+   "threshold": 10000,
+   "hidden": false,
+   "reward": {
+    "points": 2,
+    "cosmetic": "chip_gold"
+   },
+   "x": 160,
+   "y": 90,
+   "requires": [],
+   "connected": [
+    "start",
+    "w100k"
+   ]
+  },
+  "w100k": {
+   "id": "w100k",
+   "name": "ACH_W100K_NAME",
+   "desc": "ACH_D_MONEY",
+   "n": 100000,
+   "icon": "art/ui/shop_icons/money-2.png",
+   "counter": "money",
+   "threshold": 100000,
+   "hidden": false,
+   "reward": {
+    "points": 5
+   },
+   "x": 320,
+   "y": 90,
+   "requires": [
+    "w10k"
+   ],
+   "connected": [
+    "w10k",
+    "w1m"
+   ]
+  },
+  "w1m": {
+   "id": "w1m",
+   "name": "ACH_W1M_NAME",
+   "desc": "ACH_D_MONEY",
+   "n": 1000000,
+   "icon": "art/ui/shop_icons/money-3.png",
+   "counter": "money",
+   "threshold": 1000000,
+   "hidden": false,
+   "reward": {
+    "points": 10,
+    "cosmetic": "table_night"
+   },
+   "x": 480,
+   "y": 90,
+   "requires": [
+    "w100k"
+   ],
+   "connected": [
+    "w100k",
+    "w1b"
+   ]
+  },
+  "w1b": {
+   "id": "w1b",
+   "name": "ACH_W1B_NAME",
+   "desc": "ACH_D_MONEY",
+   "n": 1000000000,
+   "icon": "art/ui/ach_icons/crown.png",
+   "counter": "money",
+   "threshold": 1000000000,
+   "hidden": true,
+   "reward": {
+    "points": 50
+   },
+   "x": 640,
+   "y": 90,
+   "requires": [
+    "w1m"
+   ],
+   "connected": [
+    "w1m"
+   ]
+  },
+  "mlogin1": {
+   "id": "mlogin1",
+   "name": "ACH_MLOGIN1_NAME",
+   "desc": "ACH_D_LOGIN",
+   "n": 1,
+   "icon": "art/ui/ach_icons/calendar.png",
+   "counter": "login_streak",
+   "threshold": 1,
+   "hidden": false,
+   "reward": {
+    "points": 1
+   },
+   "x": 160,
+   "y": 180,
+   "requires": [],
+   "connected": [
+    "start",
+    "mlogin7"
+   ]
+  },
+  "mlogin7": {
+   "id": "mlogin7",
+   "name": "ACH_MLOGIN7_NAME",
+   "desc": "ACH_D_LOGIN",
+   "n": 7,
+   "icon": "art/ui/ach_icons/calendar.png",
+   "counter": "login_streak",
+   "threshold": 7,
+   "hidden": false,
+   "reward": {
+    "points": 3,
+    "cosmetic": "chip_aurora"
+   },
+   "x": 320,
+   "y": 180,
+   "requires": [
+    "mlogin1"
+   ],
+   "connected": [
+    "mlogin1",
+    "mdaily"
+   ]
+  },
+  "mdaily": {
+   "id": "mdaily",
+   "name": "ACH_MDAILY_NAME",
+   "desc": "ACH_D_COUNT",
+   "n": 1,
+   "icon": "art/ui/ach_icons/trophy.png",
+   "counter": "daily_done",
+   "threshold": 1,
+   "hidden": false,
+   "reward": {
+    "points": 5,
+    "cosmetic": "back_daily"
+   },
+   "x": 480,
+   "y": 180,
+   "requires": [
+    "mlogin1"
+   ],
+   "connected": [
+    "mlogin7",
+    "mcoll"
+   ]
+  },
+  "mcoll": {
+   "id": "mcoll",
+   "name": "ACH_MCOLL_NAME",
+   "desc": "ACH_D_COUNT",
+   "n": 5,
+   "icon": "art/ui/ach_icons/gift.png",
+   "counter": "cosmetics",
+   "threshold": 5,
+   "hidden": true,
+   "reward": {
+    "points": 10
+   },
+   "x": 640,
+   "y": 180,
+   "requires": [
+    "mdaily"
+   ],
+   "connected": [
+    "mdaily"
+   ]
+  }
+ }
+}
